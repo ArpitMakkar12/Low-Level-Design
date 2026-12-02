@@ -60,7 +60,7 @@ class ManualCar extends Car {
             return;
         }
         currentSpeed += 20;
-        System.out.println(brand + " " + model + " : Aceelerating to " + currentSpeed + " km/h");
+        System.out.println(brand + " " + model + " : Accelerating to " + currentSpeed + " km/h");
     }
 
     // Overriding brake - Dynamic Polymorphism
